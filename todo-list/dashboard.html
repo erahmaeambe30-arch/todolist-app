@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List Dashboard</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-pattern">
+    <header class="top-bar">
+        <div class="brand large">
+        <img src="assets/img/logo image.png" alt="Logo" style="width:60px; height: 60px;">
+        <h1 class="card-title">To-Do List</h1>
+        </div>
+        <div class="top-right">
+            <a href="index.html" class="btn btn-danger">Logout</a>
+        </div>
+    </header>
+
+    <main class="dashboard">
+        <section class="hero-banner">
+            <h1>Your Personal To-Do List</h1>
+            <p>Stay Organized and Boost Your Productivity</p>
+        </section>
+
+        <section class="dashboard-grid">
+            <aside class="glass-card add-task-card">
+                <h2>Add New Task</h2>
+                <form id="task-form" class="form">
+                    <div class="form-group">
+                        <label for="task-title">Task Title</label>
+                        <input type="text" id="task-title" name="title" placeholder="Enter task title" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="task-desc">Description (Optional)</label>
+                        <textarea id="task-desc" name="description" placeholder="Enter short description"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="task-priority">Priority</label>
+                        <select id="task-priority" name="priority">
+                            <option value="medium">Medium</option>
+                            <option value="high">High</option>
+                            <option value="low">Low</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Add Task</button>
+                </form>
+            </aside>
+
+            <section class="glass-card tasks-card">
+                <header class="tasks-header">
+                    <h2>Your Tasks</h2>
+                    <input type="text" id="task-search" placeholder="Search tasks..." />
+                </header>
+                <ul id="task-list" class="task-list">
+                    <!-- Tasks rendered via JS -->
+                </ul>
+            </section>
+        </section>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

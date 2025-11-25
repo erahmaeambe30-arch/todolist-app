@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List - Admin Login</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-pattern">
+    <header class="top-bar">
+        <div class="brand">
+            <img src="assets/img/logo image.png" alt="Logo" style="width:80px; height: 80px;">
+             <h1 class="card-title">To-Do List</h1>
+        </div>
+        <a href="index.html" class="btn btn-link">Back to User Login</a>
+    </header>
+
+    <main class="center-wrapper">
+        <section class="glass-card auth-card">
+            <div class="card-header">
+                <h1 class="card-title">Admin Panel</h1>
+                <p class="card-subtitle">Administrator Sign In</p>
+            </div>
+
+            <form class="form" id="admin-login-form" action="admin-dashboard.html" method="GET">
+                <div class="form-group">
+                    <label for="admin-email">Email</label>
+                    <input type="email" id="admin-email" name="admin-email" placeholder="Enter admin email" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="admin-password">Password</label>
+                    <input type="password" id="admin-password" name="admin-password" placeholder="Enter admin password" required />
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Admin Login</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

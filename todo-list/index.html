@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List - User Login</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-pattern">
+    <header class="top-bar">
+        <div class="brand">
+       <img src="assets/img/logo image.png" alt="Logo" style="width:60px; height: 60px;">
+        <h1 class="card-title">To-Do List</h1>
+        </div>
+        <a href="admin.html" class="btn btn-admin">Login as Admin</a>
+    </header>
+
+    <main class="center-wrapper">
+        <section class="glass-card auth-card">
+            <div class="card-header">
+                <h1 class="card-title">To-Do List</h1>
+                <p class="card-subtitle">Welcome Back! Please sign in</p>
+                <ul class="card-bullets">
+                    <li>Simple Task Management</li>
+                    <li>Productivity Boost</li>
+                    <li>Accessible & Customizable</li>
+                    <li>Organize Everything</li>
+                </ul>
+            </div>
+
+            <form class="form" id="user-login-form">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your username" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required />
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+                <p class="form-footer">Don't have an account? <a href="register.html" class="link">Register</a></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
